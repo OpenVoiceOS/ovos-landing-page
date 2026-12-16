@@ -24,155 +24,144 @@ export default function Teams() {
               of contributors.
             </p>
           </div>
-          <div className="grid gap-12 items-center md:grid-cols-3">
-            <div className="space-y-4 text-center">
+          <div className="grid grid-cols-1 gap-12 items-center md:grid-cols-6">
+            {/* Daniel McKnight */}
+            <div className="space-y-4 text-center md:col-span-2">
               <Image
                 className="w-64 h-64 mx-auto object-cover rounded-xl md:w-40 md:h-40 lg:w-64 lg:h-64"
                 src={core2}
-                alt="core"
-                width="640"
-                height="805"
+                alt="Daniel McKnight"
+                width={640}
+                height={805}
               />
               <div>
-                <h4 className="text-2xl font-bold dark:text-white">
-                  Daniel McKnight
-                </h4>
+                <h4 className="text-2xl font-bold dark:text-white">Daniel McKnight</h4>
                 <span className="block text-sm text-gray-500 dark:text-gray-400">
                   <FontAwesomeIcon icon={faLocationArrow} /> United States 🇺🇸
                 </span>
               </div>
               <div className="flex justify-center space-x-4">
-                <a
-                  href="https://www.linkedin.com/in/daniel-mcknight"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <FontAwesomeIcon
-                    icon={faLinkedin}
-                    className="text-blue-600 dark:text-blue-400 text-xl"
-                  />
+                <a href="https://www.linkedin.com/in/daniel-mcknight" target="_blank" rel="noopener noreferrer">
+                  <FontAwesomeIcon icon={faLinkedin} className="text-blue-600 dark:text-blue-400 text-xl" />
                 </a>
-                <a
-                  href="https://matrix.to/#/@daniel:matrix.org"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <FontAwesomeIcon
-                    icon={faCommentAlt}
-                    className="text-green-600 dark:text-green-400 text-xl"
-                  />
+                <a href="https://matrix.to/#/@daniel:matrix.org" target="_blank" rel="noopener noreferrer">
+                  <FontAwesomeIcon icon={faCommentAlt} className="text-green-600 dark:text-green-400 text-xl" />
                 </a>
-                <a
-                  href="https://github.com/NeonDaniel"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <FontAwesomeIcon
-                    icon={faGithub}
-                    className="text-xl dark:text-gray-300"
-                  />
+                <a href="https://github.com/NeonDaniel" target="_blank" rel="noopener noreferrer">
+                  <FontAwesomeIcon icon={faGithub} className="text-xl dark:text-gray-300" />
                 </a>
               </div>
             </div>
-            <div className="space-y-4 text-center">
+
+            {/* Casimiro Ferreira */}
+            <div className="space-y-4 text-center md:col-span-2">
               <Image
                 className="w-64 h-64 mx-auto object-cover rounded-xl md:w-40 md:h-40 lg:w-64 lg:h-64"
                 src={core1}
-                alt="core"
-                width="640"
-                height="805"
+                alt="Casimiro Ferreira"
+                width={640}
+                height={805}
               />
               <div>
-                <h4 className="text-2xl font-bold dark:text-white">
-                  Casimiro Ferreira
-                </h4>
+                <h4 className="text-2xl font-bold dark:text-white">Casimiro Ferreira</h4>
                 <span className="block text-sm text-gray-500 dark:text-gray-400">
                   <FontAwesomeIcon icon={faLocationArrow} /> Portugal 🇵🇹
                 </span>
               </div>
               <div className="flex justify-center space-x-4">
-                <a
-                  href="https://www.linkedin.com/in/casimiro-ferreira"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <FontAwesomeIcon
-                    icon={faLinkedin}
-                    className="text-blue-600 dark:text-blue-400 text-xl"
-                  />
+                <a href="https://www.linkedin.com/in/casimiro-ferreira" target="_blank" rel="noopener noreferrer">
+                  <FontAwesomeIcon icon={faLinkedin} className="text-blue-600 dark:text-blue-400 text-xl" />
                 </a>
-                <a
-                  href="https://matrix.to/#/@casimiro:matrix.org"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <FontAwesomeIcon
-                    icon={faCommentAlt}
-                    className="text-green-600 dark:text-green-400 text-xl"
-                  />
+                <a href="https://matrix.to/#/@casimiro:matrix.org" target="_blank" rel="noopener noreferrer">
+                  <FontAwesomeIcon icon={faCommentAlt} className="text-green-600 dark:text-green-400 text-xl" />
                 </a>
-                <a
-                  href="https://github.com/JarbasAl"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <FontAwesomeIcon
-                    icon={faGithub}
-                    className="text-xl dark:text-gray-300"
-                  />
+                <a href="https://github.com/JarbasAl" target="_blank" rel="noopener noreferrer">
+                  <FontAwesomeIcon icon={faGithub} className="text-xl dark:text-gray-300" />
                 </a>
               </div>
             </div>
-            <div className="space-y-4 text-center">
+
+            {/* Peter Steenbergen */}
+            <div className="space-y-4 text-center md:col-span-2">
               <Image
                 className="w-64 h-64 mx-auto object-cover rounded-xl md:w-40 md:h-40 lg:w-64 lg:h-64"
                 src={core3}
-                alt="woman"
+                alt="Peter Steenbergen"
                 loading="lazy"
-                width="640"
-                height="805"
+                width={640}
+                height={805}
               />
               <div>
-                <h4 className="text-2xl font-bold dark:text-white">
-                  Peter Steenbergen
-                </h4>
+                <h4 className="text-2xl font-bold dark:text-white">Peter Steenbergen</h4>
                 <span className="block text-sm text-gray-500 dark:text-gray-400">
                   <FontAwesomeIcon icon={faLocationArrow} /> Netherlands 🇳🇱
                 </span>
               </div>
               <div className="flex justify-center space-x-4">
-                <a
-                  href="https://www.linkedin.com/in/peter-steenbergen"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <FontAwesomeIcon
-                    icon={faLinkedin}
-                    className="text-blue-600 dark:text-blue-400 text-xl"
-                  />
+                <a href="https://www.linkedin.com/in/peter-steenbergen" target="_blank" rel="noopener noreferrer">
+                  <FontAwesomeIcon icon={faLinkedin} className="text-blue-600 dark:text-blue-400 text-xl" />
                 </a>
-                <a
-                  href="https://matrix.to/#/@peter:matrix.org"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <FontAwesomeIcon
-                    icon={faCommentAlt}
-                    className="text-green-600 dark:text-green-400 text-xl"
-                  />
+                <a href="https://matrix.to/#/@peter:matrix.org" target="_blank" rel="noopener noreferrer">
+                  <FontAwesomeIcon icon={faCommentAlt} className="text-green-600 dark:text-green-400 text-xl" />
                 </a>
-                <a
-                  href="https://github.com/j1nx"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <FontAwesomeIcon
-                    icon={faGithub}
-                    className="text-xl dark:text-gray-300"
-                  />
+                <a href="https://github.com/j1nx" target="_blank" rel="noopener noreferrer">
+                  <FontAwesomeIcon icon={faGithub} className="text-xl dark:text-gray-300" />
                 </a>
               </div>
             </div>
+
+            {/* Timon van Hasselt */}
+            <div className="space-y-4 text-center md:col-span-2 md:col-start-2">
+              <img
+                className="w-64 h-64 mx-auto object-cover rounded-xl md:w-40 md:h-40 lg:w-64 lg:h-64"
+                src="https://avatars.githubusercontent.com/u/11682432"
+                alt="Timon van Hasselt"
+              />
+              <div>
+                <h4 className="text-2xl font-bold dark:text-white">Timon van Hasselt</h4>
+                <span className="block text-sm text-gray-500 dark:text-gray-400">
+                  <FontAwesomeIcon icon={faLocationArrow} /> Netherlands 🇳🇱
+                </span>
+              </div>
+              <div className="flex justify-center space-x-4">
+                <a href="https://www.linkedin.com/in/timonvanhasselt" target="_blank" rel="noopener noreferrer">
+                  <FontAwesomeIcon icon={faLinkedin} className="text-blue-600 dark:text-blue-400 text-xl" />
+                </a>
+                <a href="https://matrix.to/#/@timonvanhasselt:matrix.org" target="_blank" rel="noopener noreferrer">
+                  <FontAwesomeIcon icon={faCommentAlt} className="text-green-600 dark:text-green-400 text-xl" />
+                </a>
+                <a href="https://github.com/timonvanhasselt" target="_blank" rel="noopener noreferrer">
+                  <FontAwesomeIcon icon={faGithub} className="text-xl dark:text-gray-300" />
+                </a>
+              </div>
+            </div>
+
+            {/* Flávio De Melo */}
+            <div className="space-y-4 text-center md:col-span-2 md:col-start-4">
+              <img
+                className="w-64 h-64 mx-auto object-cover rounded-xl md:w-40 md:h-40 lg:w-64 lg:h-64"
+                src="https://avatars.githubusercontent.com/u/28808345"
+                alt="Flávio De Melo"
+              />
+              <div>
+                <h4 className="text-2xl font-bold dark:text-white">Flávio De Melo</h4>
+                <span className="block text-sm text-gray-500 dark:text-gray-400">
+                  <FontAwesomeIcon icon={faLocationArrow} /> Brazil 🇧🇷
+                </span>
+              </div>
+              <div className="flex justify-center space-x-4">
+                <a href="https://be.linkedin.com/in/fl%C3%A1vio-eler-de-melo-49237b4" target="_blank" rel="noopener noreferrer">
+                  <FontAwesomeIcon icon={faLinkedin} className="text-blue-600 dark:text-blue-400 text-xl" />
+                </a>
+                <a href="https://matrix.to/#/@fdemelo:matrix.org" target="_blank" rel="noopener noreferrer">
+                  <FontAwesomeIcon icon={faCommentAlt} className="text-green-600 dark:text-green-400 text-xl" />
+                </a>
+                <a href="https://github.com/femelo" target="_blank" rel="noopener noreferrer">
+                  <FontAwesomeIcon icon={faGithub} className="text-xl dark:text-gray-300" />
+                </a>
+              </div>
+            </div>
+
           </div>
         </div>
       </div>
